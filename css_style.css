@@ -1,0 +1,149 @@
+
+/* General Page Styling */
+body {
+    background-color: #dbeafe;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #1e293b;
+}
+
+/* Dashboard Summary Container */
+.summary-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* Dashboard Summary Cards */
+.summary-card {
+    background-color: #ffffff;
+    color: #1e1b4b;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #4f46e5;
+    flex: 1;
+    min-width: 180px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Summary Card Hover Effect */
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    background-color: #1e1b4b;
+    color: #ffffff;
+    padding: 25px;
+    text-align: center;
+}
+
+.dashboard-header h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.dashboard-header p {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #312e81;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Navigation Links */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Navigation Hover Effect */
+nav a:hover {
+    color: #ffffff;
+    background-color: #4f46e5;
+}
+
+
+/* Recent Transactions Section */
+#transactions {
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Recent Transactions Heading */
+#transactions h2 {
+    color: #1e1b4b;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+
+/* Recent Transactions Message */
+#transactions p {
+    color: #64748b;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+
+/* Dashboard Overview Heading */
+#dashboard h2 {
+    color: #1e1b4b;
+    font-size: 24px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+
+/* Footer Styling */
+footer {
+    background-color: #1e1b4b;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Responsive Dashboard */
+@media (max-width: 768px) {
+
+    .summary-container {
+        flex-direction: column;
+    }
+
+    .summary-card {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    #transactions {
+        margin: 10px;
+    }
+
+}
