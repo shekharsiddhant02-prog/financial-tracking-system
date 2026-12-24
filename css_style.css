@@ -126,6 +126,56 @@ footer p {
     margin: 0;
 }
 
+.page {
+    min-height: 320px;
+}
+
+.transaction-form {
+    display: grid;
+    gap: 10px;
+    max-width: 420px;
+    margin: 20px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-form label {
+    font-weight: bold;
+}
+
+.transaction-form input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+}
+
+.transaction-form button,
+.danger-button {
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 16px;
+    color: #ffffff;
+    background: #4f46e5;
+    cursor: pointer;
+}
+
+.danger-button {
+    margin: 20px;
+    background: #b91c1c;
+}
+
+#budget-status {
+    margin: 20px;
+}
+
+#report-details {
+    margin-top: 0;
+}
+
 /* Responsive Dashboard */
 @media (max-width: 768px) {
 

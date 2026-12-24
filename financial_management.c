@@ -16,29 +16,36 @@ int main(void) {
 
         if (scanf("%d", &choice) != 1) {
             printf("Invalid choice.\n");
-            return 1;
+            int ch;
+            while ((ch = getchar()) != '\n' && ch != EOF) {
+            }
+            continue;
         }
 
         switch (choice) {
             case 1:
                 printf("Enter income amount: ");
-                if (scanf("%lf", &amount) == 1 && amount >= 0) {
+                if (scanf("%lf", &amount) == 1 && amount > 0) {
                     income += amount;
                     printf("Income added successfully.\n");
                 } else {
                     printf("Please enter a valid amount.\n");
-                    return 1;
+                    int ch;
+                    while ((ch = getchar()) != '\n' && ch != EOF) {
+                    }
                 }
                 break;
 
             case 2:
                 printf("Enter expense amount: ");
-                if (scanf("%lf", &amount) == 1 && amount >= 0) {
+                if (scanf("%lf", &amount) == 1 && amount > 0) {
                     expenses += amount;
                     printf("Expense added successfully.\n");
                 } else {
                     printf("Please enter a valid amount.\n");
-                    return 1;
+                    int ch;
+                    while ((ch = getchar()) != '\n' && ch != EOF) {
+                    }
                 }
                 break;
 
