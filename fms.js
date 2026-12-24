@@ -154,3 +154,38 @@ window.financialManagement = {
     getTransactions,
     refreshDashboard,
 };
+
+function showPage(pageId) {
+    document.querySelectorAll(".page").forEach((page) => {
+        page.hidden = page.id !== pageId;
+    });
+    document.querySelectorAll("nav a").forEach((link) => {
+        link.classList.toggle("active", link.dataset.page === pageId);
+    });
+}
+
+function setupForm(formId, type) {
+    const form = document.getElementById(formId);
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault(); // stop page reload
+        addTransaction({
+            type: type,
+            amount: form.elements.amount.value,
+            description: form.elements.description.value,
+        });
+        form.reset();
+        showPage("dashboard-page"); // show the updated totals
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("nav a").forEach((link) => {
+        link.addEventListener("click", (event) => {
+            event.preventDefault();
+            showPage(link.dataset.page);
+        });
+    });
+    setupForm("income-form", "income");
+    setupForm("expense-form", "expense");
+});
