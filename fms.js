@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (getTransactions().length === 0) {
         addTransaction({
             type: "income",
-            amount: 5000,
+            amount: 40000,
             description: "Salary",
         });
     } else {
